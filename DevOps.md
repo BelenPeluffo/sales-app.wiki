@@ -2,3 +2,4 @@
 - BE: [Render](https://dashboard.render.com/)
 -> https://[sales-app-be.onrender.com](https://sales-app-be.onrender.com/)/
 - FE: [Vercel](https://vercel.com/belenpeluffos-projects/sales-app)
+-> https://[sales-app](https://sales-app-pearl-two.vercel.app/)-pearl-two.vercel.app/
