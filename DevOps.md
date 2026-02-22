@@ -1,3 +1,4 @@
 - DB: [Supabase](https://supabase.com/dashboard/project/btexroojehblyhfsfxux), postgreSQL
 - BE: [Render](https://dashboard.render.com/)
+-> https://[sales-app-be.onrender.com](https://sales-app-be.onrender.com/)/
 - FE: [Vercel](https://vercel.com/belenpeluffos-projects/sales-app)
