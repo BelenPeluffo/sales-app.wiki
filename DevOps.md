@@ -1,0 +1,3 @@
+- DB: [Supabase](https://supabase.com/dashboard/project/btexroojehblyhfsfxux), postgreSQL
+- BE: [Render](https://dashboard.render.com/)
+- FE: [Vercel](https://vercel.com/belenpeluffos-projects/sales-app)
