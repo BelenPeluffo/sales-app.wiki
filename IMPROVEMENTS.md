@@ -1,3 +1,5 @@
 - Header de Session/CrearMovimiento:
    - [ ] Que se obtenga dinámicamente en función del valor del monto de inicio al comenzar la sesión
    - [ ] Que tenga el `AR$`
+- Crear movimiento FORM
+   - [ ] Al hacer hover sobre cada ítem, que se estilice el div principal con un bg-color=gray, o algo así.
